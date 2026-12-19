@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="title desc">
+  <title id="title">Inside a hearth</title>
+  <desc id="desc">Glowing embers on top of ash, with a fragment of burnt bone in an older layer below.</desc>
+  <defs>
+    <radialGradient id="light" cx=".26" cy=".4" r=".62">
+      <stop stop-color="#9e4923"/><stop offset=".52" stop-color="#452522"/><stop offset="1" stop-color="#171e26"/>
+    </radialGradient>
+    <linearGradient id="flame" x2="0" y2="1">
+      <stop stop-color="#ff683a"/><stop offset="1" stop-color="#fff59c"/>
+    </linearGradient>
+    <pattern id="grit" width="37" height="23" patternUnits="userSpaceOnUse">
+      <path d="M4 18l7-1M29 7l4 1M15 3h3" stroke="#ffdda2" stroke-width="1.5" opacity=".29"/>
+      <circle cx="21" cy="14" r="2" fill="#121417" opacity=".5"/>
+    </pattern>
+  </defs>
+  <rect width="440" height="148" fill="url(#light)"/>
+  <path d="M0 65Q32 67 71 76T155 79T246 70V148H0Z" fill="#574035"/>
+  <path d="M0 100Q62 115 112 111T246 86V148H0Z" fill="#382b2a"/>
+  <path d="M0 65Q48 58 99 69T246 59V81Q198 82 159 93T53 85L0 81Z" fill="#90837b"/>
+  <path d="M0 65Q48 58 99 69T246 59V148H0Z" fill="url(#grit)"/>
+  <path d="M58 64L81 51L103 58L125 52L145 58L161 51L190 65L138 76L89 69Z" fill="#271c1c" stroke="#ff8043" stroke-width="2"/>
+  <path d="M72 62l18-3 7 7m32 3 16-5 10 2 16-6M105 63l10-2" fill="none" stroke="#ffb552" stroke-width="3" stroke-linecap="round"/>
+  <path d="M106 61Q81 53 88 28Q90 43 101 42C100 22 122 26 116 5Q137 20 125 41Q140 39 144 25Q152 56 127 62Z" fill="url(#flame)"/>
+  <path d="M109 62Q104 54 119 36Q116 47 127 51L123 62Z" fill="#fff2bd"/>
+  <path d="M69 114q-6-4 0-8t9 3l40 8q5-7 10-3t-1 8q4 8-5 8l-5-6-42-9q-9 9-6-1Z" fill="#c4a78a"/>
+  <g fill="none" stroke="#ebdbc2"><path d="M155 65L215 30H269M135 82L206 74H269M106 119H269"/></g>
+  <g fill="#ffdb9a"><circle cx="155" cy="65" r="3"/><circle cx="135" cy="82" r="3"/><circle cx="106" cy="119" r="3"/></g>
+  <g font-family="Arial, sans-serif" font-size="17" fill="#ffebd2">
+    <text x="282" y="36">Embers</text><text x="282" y="80">Plant ash</text><text x="282" y="125">Burnt bone</text>
+  </g>
+</svg>

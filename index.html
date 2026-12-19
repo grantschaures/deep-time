@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090a0c">
+  <title>Deep Time — An interactive history of Earth</title>
+  <meta name="description" content="Explore 4.54 billion years of Earth's history through illustrated milestones and concepts, from abiogenesis to artificial intelligence.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="list" viewBox="0 0 24 24">
+      <path d="M8 5h13M8 12h13M8 19h13M3 5h.3M3 12h.3M3 19h.3"/>
+    </symbol>
+    <symbol id="sound" viewBox="0 0 24 24">
+      <path d="M2 10v4M6 6v12M10 3v18M14 8v8M18 5v14M22 10v4"/>
+    </symbol>
+    <symbol id="mute" viewBox="0 0 24 24">
+      <path d="M2 10v4M6 7v10M10 4v8M14 8M14 14v3M10 18v2M18 10v9M22 10v4M3 22 21 2"/>
+    </symbol>
+    <symbol id="expand" viewBox="0 0 24 24">
+      <path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>
+    </symbol>
+    <symbol id="collapse" viewBox="0 0 24 24">
+      <path d="M9 3v6H3m18 0h-6V3m0 18v-6h6M3 15h6v6"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.8q0-1.2 1-.6l12 7.2q1 .6 0 1.2L8 19.8q-1 .6-1-.6z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 6v12M16 6v12"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.4"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  </svg>
+
+  <div class="app">
+    <div class="backdrop" aria-hidden="true" id="backdrop"></div>
+    <header>
+      <a href="#birth" class="brand" aria-label="Deep Time, return to the first event">
+        <img src="assets/mark.svg" width="40" height="40" alt="">
+        Deep Time
+      </a>
+      <nav aria-label="Timeline tools">
+        <button id="index" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#list"/></svg>Event index</button>
+        <span class="divider"></span>
+        <button class="icon" id="audio" aria-label="Ambient sound" title="Turn on ambient sound" aria-pressed="false">
+          <svg aria-hidden="true"><use href="#mute"/></svg>
+        </button>
+        <button class="icon" id="fullscreen" aria-label="Enter full screen" title="Enter full screen">
+          <svg aria-hidden="true"><use href="#expand"/></svg>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <article id="hero" aria-labelledby="title">
+        <div aria-live="polite" aria-atomic="true" id="story">
+          <p id="age" class="eyebrow"></p>
+          <h1 id="title"></h1>
+          <p id="summary"></p>
+        </div>
+        <button id="explore" class="pill" aria-haspopup="dialog">
+          <span id="explore-label">Explore event</span> <svg aria-hidden="true"><use href="#external"/></svg>
+        </button>
+      </article>
+      <noscript>Enable JavaScript to explore the timeline.</noscript>
+
+      <section class="timeline" aria-label="Earth history timeline">
+        <div id="rail" role="group" aria-label="Choose an event or concept. Use the arrow keys to move through the timeline."></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="transport" role="group" aria-label="Playback">
+        <button class="icon" aria-label="Previous event" title="Previous event (←)" id="previous">
+          <svg aria-hidden="true" class="back"><use href="#chevron"/></svg>
+        </button>
+        <button class="icon" aria-label="Play timeline" title="Play timeline" id="playback">
+          <svg aria-hidden="true"><use href="#play"/></svg>
+        </button>
+        <button class="icon" aria-label="Next event" title="Next event (→)" id="next">
+          <svg aria-hidden="true"><use href="#chevron"/></svg>
+        </button>
+        <div class="counter"><span id="number"></span><span class="slash">/</span><span id="total"></span></div>
+      </div>
+      <div class="overview" id="overview" role="group" aria-label="Jump to a geological eon">
+        <div id="cursor" aria-hidden="true"></div>
+      </div>
+      <button class="icon" id="about" aria-label="About this timeline" title="About this timeline" aria-haspopup="dialog">
+        <svg aria-hidden="true"><use href="#info"/></svg>
+      </button>
+    </footer>
+  </div>
+
+  <dialog id="panel" aria-labelledby="panel-title">
+    <form method="dialog"><button autofocus class="icon close" aria-label="Close"><svg aria-hidden="true"><use href="#x"/></svg></button></form>
+    <div id="content"></div>
+  </dialog>
+</body>
+</html>

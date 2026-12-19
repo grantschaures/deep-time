@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="title desc">
+  <title id="title">Mammals Diversify</title>
+  <desc id="desc">At Corral Bluffs, mammal diversity roughly doubled within 100,000 years of the impact. By 300,000 years, fossils show more specialized diets.</desc>
+  <defs>
+    <radialGradient id="glow" r=".76">
+      <stop stop-color="#204952"/><stop offset="1" stop-color="#101922"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path fill="#8ee6dd" d="M0 0 8 4 0 8 2 4Z"/></marker>
+  </defs>
+  <rect width="440" height="148" fill="url(#glow)"/>
+  <g fill="#edfaff" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+    <path d="M33 72h384" stroke="#8ee6dd" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <g fill="#1b3842" stroke="#9be5df" stroke-width="3">
+      <circle cx="49" cy="72" r="7"/><circle cx="167" cy="72" r="7"/><circle cx="385" cy="72" r="7"/>
+    </g>
+    <g fill="#f8c980">
+      <path d="m17 11 42 24-11 12Z"/><circle cx="53" cy="40" r="9"/>
+      <circle cx="158" cy="25" r="7"/><circle cx="150" cy="45" r="7"/><circle cx="170" cy="45" r="7"/><circle cx="178" cy="25" r="7"/>
+    </g>
+    <path d="M325 48Q323 10 359 11Q361 45 325 48Z" fill="#9cde9d"/>
+    <path d="m321 51 28-30" stroke="#487e56" stroke-width="2.5"/>
+    <ellipse cx="381" cy="34" rx="12" ry="17" fill="#d19664" transform="rotate(28 381 34)"/>
+    <path d="m375 45 12-23" stroke="#ffe3b9" stroke-width="2"/>
+    <text x="48" y="106">Impact</text>
+    <text x="167" y="106" fill="#a1e5df">+100,000 years</text><text x="167" y="130">Twice the diversity</text>
+    <text x="350" y="106" fill="#a1e5df">+300,000 years</text><text x="350" y="130">Specialized diets</text>
+  </g>
+</svg>

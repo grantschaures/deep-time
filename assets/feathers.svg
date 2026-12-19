@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="title desc">
+  <title id="title">Before Flight</title>
+  <desc id="desc">Loose filaments in a downy feather trap air. In a vaned feather, rows of barbs spread from a central shaft to form a flat surface.</desc>
+  <defs>
+    <radialGradient id="glow" r=".76">
+      <stop stop-color="#423638"/><stop offset="1" stop-color="#101922"/>
+    </radialGradient>
+    
+  </defs>
+  <rect width="440" height="148" fill="url(#glow)"/>
+  <g fill="#edfaff" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+    <path d="M92 99Q38 95 38 56q1-8 6-10M92 99Q47 87 47 48q1-8 6-10M92 99Q56 80 56 41q1-8 6-10M92 99Q65 74 65 35q1-8 6-10M92 99Q74 69 74 30q1-8 6-10M92 99Q83 65 83 26q1-8 6-10M92 99Q92 63 92 24q1-8 6-10M92 99Q101 65 101 26q1-8 6-10M92 99Q110 69 110 30q1-8 6-10M92 99Q119 74 119 35q1-8 6-10M92 99Q128 80 128 41q1-8 6-10M92 99Q137 87 137 48q1-8 6-10M92 99Q146 95 146 56q1-8 6-10" fill="none" stroke="#cfbeac" stroke-width="3"/>
+    <path d="M92 109V78M92 94Q72 36 50 85M92 90Q140 48 142 78M90 82Q63 50 80 32M97 80Q119 42 144 45" stroke="#fff0cf" stroke-width="2" fill="none"/>
+    <circle cx="54" cy="61" r="5" fill="#91dbff"/><circle cx="91" cy="33" r="5" fill="#91dbff"/><circle cx="122" cy="50" r="5" fill="#91dbff"/>
+    <path d="M269 101Q266 42 399 12Q374 82 269 101Z" fill="#c3774a" stroke="#dca26d" stroke-width="2"/>
+    <path d="M276 96l5-24m-5 24 29-1M285 90l5-24m-5 24 29-1M294 84l5-24m-5 24 29-1M303 78l5-24m-5 24 29-1M312 72l5-24m-5 24 29-1M321 66l5-24m-5 24 29-1M330 60l5-24m-5 24 29-1M339 54l5-24m-5 24 29-1M348 48l5-24m-5 24 29-1M357 42l5-24m-5 24 29-1" stroke="#f5bf7b" stroke-width="2" fill="none"/>
+    <path d="M243 115 391 17" fill="none" stroke="#fff2c7" stroke-width="3"/>
+    <path d="m276 65-18-28h-14M328 64l26 24h20" fill="none" stroke="#bfeef1" stroke-width="1.5"/>
+    <text x="215" y="41">Barbs</text><text x="397" y="94">Shaft</text>
+    <text x="90" y="133">Down traps air</text><text x="313" y="133">Flat vane</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="title desc">
+  <title id="title">Multicellularity</title>
+  <desc id="desc">A single cell divides into attached cells. Continued growth forms a filament with an anchoring cell at its base.</desc>
+  <defs>
+    <radialGradient id="glow" r=".76">
+      <stop stop-color="#42324e"/><stop offset="1" stop-color="#101922"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path fill="#8ee6dd" d="M0 0 8 4 0 8 2 4Z"/></marker>
+    <g id="cell">
+      <rect width="36" height="36" x="-18" y="-18" rx="11" fill="#b24f58" stroke="#ffa78d" stroke-width="2"/>
+      <circle r="7" fill="#652748"/><path d="M-12-1Q-11-13 4-12" fill="none" stroke="#ffac91" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="440" height="148" fill="url(#glow)"/>
+  <g fill="#edfaff" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+    <use href="#cell" x="63" y="66"/>
+    <use href="#cell" x="155" y="66"/><use href="#cell" x="190" y="66"/>
+    <path d="M96 66h27M222 66h32" stroke="#8ee6dd" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <g transform="translate(286 15) scale(.88 .58)">
+      <use href="#cell"/><use href="#cell" y="35"/><use href="#cell" y="70"/>
+      <use href="#cell" y="105"/><use href="#cell" y="140"/>
+    </g>
+    <path d="M271 108h30q-4 19 19 24h-67q20-7 18-24Z" fill="#db9875" stroke="#ffcb91" stroke-width="2"/>
+    <path d="M222 140q85-12 192 1" stroke="#796465" stroke-width="8" fill="none"/>
+    <path d="M306 30h23M302 117h24" stroke="#f8d9cc"/>
+    <text x="62" y="119">One cell</text><text x="171" y="119">Division</text>
+    <text x="379" y="36">Filament</text><text x="378" y="113">Anchoring</text><text x="378" y="131">cell</text>
+  </g>
+</svg>

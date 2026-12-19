@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="title desc">
+  <title id="title">Flower Partners</title>
+  <desc id="desc">A beetle picks up yellow pollen from the anther of one flower and carries it to the stigma of a second flower.</desc>
+  <defs>
+    <radialGradient id="glow" r=".76">
+      <stop stop-color="#23483b"/><stop offset="1" stop-color="#101922"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path fill="#8ee6dd" d="M0 0 8 4 0 8 2 4Z"/></marker>
+    <g id="flower">
+      <path d="M0 20V0M0-3V-47" stroke="#96d895" stroke-width="6"/>
+      <ellipse cy="-48" rx="10" ry="5" fill="#add996"/>
+      <path d="M-11-5-21-32M11-5 21-32" stroke="#dfad63" stroke-width="3"/>
+      <g fill="#ffc447"><ellipse cx="-22" cy="-33" rx="6" ry="9"/><ellipse cx="22" cy="-33" rx="6" ry="9"/></g>
+      <path d="M0 10Q-50 8-51-35Q-21-29 0-4Q21-29 51-35Q50 8 0 10" fill="#efb5a9" stroke="#ffdcd0" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="440" height="148" fill="url(#glow)"/>
+  <g fill="#edfaff" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+    <use href="#flower" x="85" y="92"/><use href="#flower" x="353" y="92"/>
+    <path d="M116 48Q214-12 334 34" stroke="#8ee6dd" stroke-dasharray="5 7" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+    <g transform="translate(216 34) rotate(-10)">
+      <path d="M-12-5l-12-12m26 15 2-16M-12 5l-13 12M0 3l2 14m9-18 8 13m0-24-7 10" stroke="#ded2b2" stroke-width="2"/>
+      <circle cx="15" r="10" fill="#322620" stroke="#e5b885"/>
+      <ellipse rx="21" ry="14" fill="#ad612e" stroke="#e5b885" stroke-width="2"/>
+      <path d="M-19 0H19" stroke="#5c301f" stroke-width="2"/>
+    </g>
+    <g fill="#ffcf5d">
+      <circle cx="192" cy="56" r="4"/><circle cx="205" cy="51" r="3"/><circle cx="218" cy="52" r="4"/>
+      <circle cx="231" cy="45" r="4"/><circle cx="349" cy="33" r="4"/><circle cx="357" cy="33" r="4"/>
+    </g>
+    <path d="M41 46 59 60M384 34 363 43" fill="none" stroke="white"/>
+    <text x="42" y="34">Anther</text><text x="398" y="25">Stigma</text><text x="212" y="81">Pollen</text>
+    <text x="84" y="135">Pickup</text><text x="354" y="135">Transfer</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="title desc">
+  <title id="title">Vascular Plants</title>
+  <desc id="desc">A forked stem bears spore capsules at its tips. In a magnified section, xylem carries water up and phloem delivers sugars to growing tissues.</desc>
+  <defs>
+    <radialGradient id="glow" r=".76">
+      <stop stop-color="#213d39"/><stop offset="1" stop-color="#101922"/>
+    </radialGradient>
+    
+  </defs>
+  <rect width="440" height="148" fill="url(#glow)"/>
+  <g fill="#edfaff" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+    <path d="M5 135Q53 116 156 135" fill="none" stroke="#826555" stroke-width="14"/>
+    <path d="M83 128V74L43 36M83 74 124 36M63 54 75 32M99 58 96 29" stroke="#91c770" fill="none" stroke-width="7"/>
+    <path d="M83 123V74L43 36M83 74 124 36" stroke="#d4f1a6" stroke-width="1.5" fill="none"/>
+    <g fill="#e5a953" stroke="#ffcf80" stroke-width="2">
+      <ellipse cx="40" cy="33" rx="8" ry="10"/><ellipse cx="75" cy="26" rx="7" ry="10"/>
+      <ellipse cx="96" cy="23" rx="7" ry="10"/><ellipse cx="127" cy="33" rx="8" ry="10"/>
+    </g>
+    <circle cx="83" cy="95" r="14" fill="none" stroke="#deeee5"/>
+    <path d="m92 84 86-50M95 103l83 19" stroke="#a0bdbf" stroke-dasharray="4 4"/>
+    <path d="M183 27v98" stroke="#255e87" stroke-width="26"/>
+    <path d="M208 27v98" stroke="#92592c" stroke-width="20"/>
+    <path d="M183 120V32m-8 11 8-11 8 11" fill="none" stroke="#85d6ff" stroke-width="3"/>
+    <path d="M208 34v82l-6-9m6 9 6-9" fill="none" stroke="#ffce67" stroke-width="3"/>
+    <text x="323" y="35" fill="#85d6ff">Xylem</text><text x="323" y="56">Water and minerals</text>
+    <text x="323" y="93" fill="#ffce67">Phloem</text><text x="323" y="114">Sugars</text>
+    <path d="M30 36H16v23" fill="none" stroke="#ffcc80"/><text x="37" y="76" font-size="15">Capsules</text>
+  </g>
+</svg>

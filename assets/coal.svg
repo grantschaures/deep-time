@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="title desc">
+  <title id="title">Coal Formation</title>
+  <desc id="desc">A swamp floor accumulates plant remains as peat. Sediment buries the peat and, with heat and pressure over time, it becomes coal.</desc>
+  <defs>
+    <radialGradient id="glow" r=".76">
+      <stop stop-color="#34473d"/><stop offset="1" stop-color="#101922"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path fill="#8ee6dd" d="M0 0 8 4 0 8 2 4Z"/></marker>
+  </defs>
+  <rect width="440" height="148" fill="url(#glow)"/>
+  <g fill="#edfaff" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+    <path d="M0 63h440v85H0Z" fill="#665044"/>
+    <path d="M0 83Q96 69 210 87T440 84V57H0Z" fill="#a5744d"/>
+    <path d="M0 101Q66 80 203 103T440 102V86Q362 99 214 84T0 83Z" fill="#462f2a"/>
+    <path d="M0 105q98-22 229 1T440 99v49H0Z" fill="#171b22"/>
+    <path d="M0 128q112-20 232-1t208-4v26H0Z" fill="#674f3f"/>
+    <path d="M0 48Q61 37 150 48L440 48V63H0Z" fill="#337089"/>
+    <path d="M0 51q56-5 117 1m19 3h26m42-1h32" stroke="#99c6cc" fill="none"/>
+    <g stroke-linecap="butt">
+      <path d="M45 53V21M109 57V32" stroke="#8c6b48" stroke-width="10"/>
+      <path d="M18 23q28-24 53 1M35 16Q45 2 57 13M87 36q18-22 45 1" fill="none" stroke="#72b37e" stroke-width="9"/>
+    </g>
+    <path d="M27 70l38 4m9-5 58 4M39 90l15-1m17 1 22 2M30 111l29-1m9 5 27-1" stroke="#deb27b" stroke-width="2" opacity=".74"/>
+    <path d="M261 32v72" marker-end="url(#arrow)" fill="none" stroke="#8ee6dd" stroke-width="3"/>
+    <text x="230" y="21">Heat and pressure</text>
+    <text x="364" y="38">Swamp</text><text x="152" y="77">Sediment</text>
+    <text x="148" y="94">Peat</text><text x="148" y="117">Coal</text>
+  </g>
+</svg>

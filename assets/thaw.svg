@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="title desc">
+  <title id="title">The Great Thaw</title>
+  <desc id="desc">Volcanoes release carbon dioxide above the ice. As ice retreats, exposed ocean absorbs more sunlight, accelerating the thaw.</desc>
+  <defs>
+    <radialGradient id="glow" r=".76">
+      <stop stop-color="#244c62"/><stop offset="1" stop-color="#101922"/>
+    </radialGradient>
+    
+  </defs>
+  <rect width="440" height="148" fill="url(#glow)"/>
+  <g fill="#edfaff" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+    <path d="M0 100 91 85 170 104 222 89 440 100V148H0Z" fill="#124565"/>
+    <path d="M0 96 31 88 55 92 126 76 168 92 223 92 205 119 120 115 72 131 0 119Z" fill="#8dbbd1"/>
+    <path d="M0 96 31 84 55 88 126 76 168 86 223 92 155 100 101 96 74 109 0 103Z" fill="#e1f5ff"/>
+    <path d="M17 95 65 51 83 51 132 95Z" fill="#594948"/>
+    <path d="M50 70l16-19h17l20 20-21-10-3 18-9-18Z" fill="#f99954"/>
+    <path d="M70 45q-12-12 1-18M82 45q-9-11 3-19" fill="none" stroke="#bed7db" stroke-width="3"/>
+    <text x="73" y="20">Volcanic CO₂</text>
+    <circle cx="265" cy="26" r="18" fill="#ffbf67"/>
+    <g stroke="#ffdc83" stroke-width="3" fill="none">
+      <path d="m233 43-50 41-40-51m-1 14 1-14 14 5M296 44l56 50m-16-1 16 1-4-15"/>
+      <path d="m349 102 28 26m-14 0h14l-3-13" stroke-dasharray="4 5"/>
+    </g>
+    <text x="212" y="21">Light</text>
+    <text x="372" y="27">More heat</text><text x="372" y="47">absorbed</text>
+    <text x="104" y="141">Reflective ice</text><text x="282" y="131">Open water</text>
+  </g>
+</svg>

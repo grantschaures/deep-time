@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="title desc">
+  <title id="title">Living Armor</title>
+  <desc id="desc">Nested sections form a ridged Cloudina tube. A small round hole in the wall is a possible trace of a predator.</desc>
+  <defs>
+    <radialGradient id="glow" r=".76">
+      <stop stop-color="#204952"/><stop offset="1" stop-color="#101922"/>
+    </radialGradient>
+    <linearGradient id="shell" x2="0" y2="1">
+      <stop stop-color="#b67f52"/><stop offset=".32" stop-color="#f6d99b"/><stop offset="1" stop-color="#8b5847"/>
+    </linearGradient>
+    <g id="rim">
+      <path d="M0-23Q37-22 74-43C55-5 62 25 74 43Q32 25 0 23Z" fill="url(#shell)" stroke="#81543e" stroke-width="2"/>
+      <path d="M57-32Q42-2 57 32" stroke="#ffe2b4" stroke-width="2" fill="none"/>
+    </g>
+  </defs>
+  <rect width="440" height="148" fill="url(#glow)"/>
+  <g fill="#edfaff" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+    <g transform="rotate(-8 217 78)">
+      <path d="M37 88Q58 48 130 67L303 45V112L54 96Z" fill="#9f7252"/>
+      <use href="#rim" x="42" y="84" transform="translate(15 37) scale(.55)"/>
+      <use href="#rim" transform="translate(73 83) scale(.67)"/>
+      <use href="#rim" transform="translate(111 82) scale(.73)"/>
+      <use href="#rim" transform="translate(151 81) scale(.81)"/>
+      <use href="#rim" transform="translate(194 80) scale(.89)"/>
+      <use href="#rim" transform="translate(242 79)"/>
+      <ellipse cx="316" cy="79" rx="23" ry="43" fill="#553f39" stroke="#f8d698" stroke-width="4"/>
+      <ellipse cx="218" cy="72" rx="7" ry="9" fill="#322e34" stroke="#fff1ba" stroke-width="2"/>
+    </g>
+    <path d="M117 37v13l21 18M218 82v33M324 108l20 14h18" stroke="#cbf8fa" fill="none" stroke-width="1.5"/>
+    <text x="101" y="29">Nested funnels</text><text x="218" y="136">Possible borehole</text><text x="388" y="128">Rim</text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="title desc">
+  <title id="title">Early Vertebrates</title>
+  <desc id="desc">Side view of a jawless fish with an eye near the snout, a row of gill arches and repeated muscle segments along the tail.</desc>
+  <defs>
+    <radialGradient id="glow" r=".76">
+      <stop stop-color="#204952"/><stop offset="1" stop-color="#101922"/>
+    </radialGradient>
+    <linearGradient id="fish" x2="0" y2="1">
+      <stop stop-color="#396779"/><stop offset=".55" stop-color="#63adab"/><stop offset="1" stop-color="#d2c496"/>
+    </linearGradient>
+  </defs>
+  <rect width="440" height="148" fill="url(#glow)"/>
+  <g fill="#edfaff" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+    <path d="M133 58q83-44 155 1" fill="#507c89" stroke="#7cc7cb" stroke-width="2"/>
+    <path d="M28 82Q57 40 159 47T346 75Q369 77 411 54L400 76 412 94Q378 83 348 85C230 96 100 137 28 82Z" fill="url(#fish)" stroke="#a0e8e2" stroke-width="2"/>
+    <path d="M158 77Q245 71 354 81" stroke="#cef1dc" fill="none" stroke-width="2"/>
+    <circle cx="72" cy="74" r="10" fill="#18212b" stroke="#ffda91" stroke-width="3"/>
+    <circle cx="69" cy="71" r="3" fill="white"/>
+    <path d="M93 62q10 14 1 31M102 60q10 14 1 35M111 59q10 14 1 36M120 58q10 14 1 37M129 58q10 14 1 37M138 58q10 14 1 36M147 58q10 14 1 35" fill="none" stroke="#ffe3a9" stroke-width="3"/>
+    <path d="M177 55l-13 20 14 23m24-41-14 18 14 20m23-34-13 14 14 16m22-27-11 12 11 13m19-21-9 9 10 10m19-16-7 7 8 7" fill="none" stroke="#2b6268" stroke-width="3"/>
+    <path d="M71 58 52 33m70 68v13m96-56 18-24h28" fill="none" stroke="#fff9e2" stroke-width="1.5"/>
+    <text x="47" y="25">Eye</text><text x="121" y="134">Gill arches</text><text x="309" y="26">Muscle segments</text>
+  </g>
+</svg>

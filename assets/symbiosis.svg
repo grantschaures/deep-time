@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="title desc">
+  <title id="title">Endosymbiosis</title>
+  <desc id="desc">A bacterium inside a host cell becomes a mitochondrion over many generations. The organelle retains some of its own DNA.</desc>
+  <defs>
+    <radialGradient id="glow" r=".76">
+      <stop stop-color="#204952"/><stop offset="1" stop-color="#101922"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path fill="#8ee6dd" d="M0 0 8 4 0 8 2 4Z"/></marker>
+  </defs>
+  <rect width="440" height="148" fill="url(#glow)"/>
+  <g fill="#edfaff" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+    <circle cx="81" cy="63" r="48" fill="#295363" stroke="#86e2e0" stroke-width="2"/>
+    <circle cx="66" cy="50" r="16" fill="#447b94" stroke="#9bd9ef"/>
+    <rect x="65" y="69" width="45" height="20" rx="10" transform="rotate(-16 88 79)" fill="#f4a458" stroke="#ffde9f" stroke-width="2"/>
+    <path d="M75 81q2-11 11-3t12-5" stroke="#824328" stroke-width="2.5" fill="none"/>
+    <path d="M141 62h74" fill="none" stroke="#8ee6dd" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <circle cx="279" cy="63" r="48" fill="#295363" stroke="#86e2e0" stroke-width="2"/>
+    <circle cx="266" cy="42" r="14" fill="#447b94" stroke="#9bd9ef"/>
+    <rect x="247" y="60" width="66" height="32" rx="16" fill="#b35730" stroke="#ffce77" stroke-width="2"/>
+    <path d="M254 80q2-28 8-5t8-1 10 3 8-4" fill="none" stroke="#ffdb91" stroke-width="3"/>
+    <circle cx="298" cy="75" r="7" fill="none" stroke="#ffe1af" stroke-width="2"/>
+    <path d="M306 75h57l14-15" fill="none" stroke="#ffe1af" stroke-width="1.5"/>
+    <text x="378" y="51">DNA</text><text x="180" y="35">Time</text>
+    <text x="82" y="135">Host + bacterium</text><text x="282" y="135">Mitochondrion</text>
+  </g>
+</svg>

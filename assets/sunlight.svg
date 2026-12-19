@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="title desc">
+  <title id="title">Photosynthesis</title>
+  <desc id="desc">Sunlight reaches a cyanobacterium. Water and carbon dioxide enter, while oxygen leaves and sugars form inside.</desc>
+  <defs>
+    <radialGradient id="glow" r=".76">
+      <stop stop-color="#204952"/><stop offset="1" stop-color="#101922"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path fill="#8ee6dd" d="M0 0 8 4 0 8 2 4Z"/></marker>
+  </defs>
+  <rect width="440" height="148" fill="url(#glow)"/>
+  <g fill="#edfaff" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+    <circle cx="142" cy="29" r="13" fill="#ffcc66"/>
+    <path d="M142 7v4m0 36v4M120 29h4m36 0h4m-37-16 4 4m22 24 4 4m-30 0 4-4m22-24 4-4M164 41l19 15m-8-20 23 18m-46-4 15 12" stroke="#ffcc66" stroke-width="2"/>
+    <text x="70" y="34">Sunlight</text>
+    <rect x="157" y="64" width="148" height="70" rx="35" fill="#1c715f" stroke="#78e5a3" stroke-width="2"/>
+    <rect x="164" y="71" width="134" height="56" rx="28" fill="#145651" stroke="#4eb585" stroke-width="3"/>
+    <path d="M182 84h28m12 0h56m-91 32h40m8 0h41" stroke="#5bb78a" stroke-width="3"/>
+    <g fill="none" stroke="#8ee6dd" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M80 75h65"/><path d="M92 120h56"/><path d="M312 89q44-7 52-37"/>
+    </g>
+    <circle cx="276" cy="44" r="6" fill="none" stroke="#95cdeb"/><circle cx="293" cy="24" r="10" fill="none" stroke="#95cdeb"/>
+    <text x="43" y="81">Water</text><text x="46" y="114">Carbon</text><text x="46" y="134">dioxide</text><text x="231" y="106">Sugars</text>
+    <text x="369" y="38">Oxygen</text>
+  </g>
+</svg>

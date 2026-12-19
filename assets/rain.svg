@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="title desc">
+  <title id="title">A Cooling Planet</title>
+  <desc id="desc">Water vapor rises from hot rock. Cooling forms droplets in clouds, and falling rain collects in low ground.</desc>
+  <defs>
+    <radialGradient id="glow" r=".76">
+      <stop stop-color="#204952"/><stop offset="1" stop-color="#101922"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path fill="#8ee6dd" d="M0 0 8 4 0 8 2 4Z"/></marker>
+  </defs>
+  <rect width="440" height="148" fill="url(#glow)"/>
+  <g fill="#edfaff" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+    <path d="M0 106 43 81 61 85 83 76 151 115 197 127 245 148H0Z" fill="#66504a"/>
+    <path d="M0 115 32 98 54 95 31 122 84 99 175 140 216 148H0Z" fill="#b0603e"/>
+    <path d="m28 103 21-16 12 2 20-10 44 25" stroke="#ffbe71" fill="none" stroke-width="4"/>
+    <path d="M138 148Q256 77 440 93V148Z" fill="#205874"/>
+    <path d="M201 117q52-13 119-10t120-2M268 129q49-7 98-5M390 114l47 1" stroke="#83c8dc" stroke-width="2" fill="none"/>
+    <path d="M60 77Q81 58 62 48M80 69Q101 47 86 41" fill="none" stroke="#b7dade" stroke-width="3"/>
+    <g stroke="#8ee6dd" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M100 32Q127 18 154 34"/><path d="M258 38Q293 15 320 35"/>
+    </g>
+    <g fill="#b6d4e1">
+      <rect x="165" y="34" width="84" height="22" rx="11"/><circle cx="186" cy="34" r="15"/>
+      <circle cx="210" cy="32" r="21"/><circle cx="231" cy="38" r="14"/>
+    </g>
+    <path d="M172 64l-4 11m21-10-5 15m19-15-3 8m20-8-5 13m18-14-4 8M333 47l-9 23m32-25-13 36m40-33-9 24m23-14-8 20" stroke="#84cdff" stroke-width="3"/>
+    <text x="50" y="31">Steam</text><text x="205" y="100">Droplets</text><text x="366" y="34">Rain</text>
+    <text x="69" y="139">Hot rock</text><text x="332" y="144">Surface water</text>
+  </g>
+</svg>

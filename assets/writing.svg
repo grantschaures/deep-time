@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="title desc">
+  <title id="title">A simplified grain account</title>
+  <desc id="desc">Impressed circles indicate a quantity. A stalk of grain represents the goods recorded.</desc>
+  <defs>
+    <radialGradient id="ground" cx=".25" cy=".45" r=".74">
+      <stop stop-color="#653621"/><stop offset="1" stop-color="#172029"/>
+    </radialGradient>
+    <linearGradient id="clay" x1="0" y1="0" x2=".67" y2="1">
+      <stop stop-color="#fbd495"/><stop offset=".42" stop-color="#dfa263"/><stop offset="1" stop-color="#a55c34"/>
+    </linearGradient>
+    <linearGradient id="stamp" x2=".25" y2="1">
+      <stop stop-color="#46271e"/><stop offset="1" stop-color="#a85e35"/>
+    </linearGradient>
+    <pattern id="texture" width="29" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.1"/><circle cx="23" cy="17" r=".8"/><path d="M13 12l3-1" stroke="#521e14"/>
+    </pattern>
+    <path id="tablet" d="M40 22Q60 12 121 16T200 22Q219 30 214 80T189 132Q78 139 40 127Q20 110 25 66T40 22Z"/>
+    <circle id="amount" r="9.5" fill="url(#stamp)" stroke="#fbc781" stroke-width="1.5"/>
+    <path id="ear" d="M163 113V46M163 95Q140 92 137 77Q157 79 163 95Q166 79 189 77Q185 92 163 95M163 76Q144 73 141 59Q158 61 163 76Q167 61 186 59Q182 74 163 76M163 59Q153 48 163 33Q174 46 163 59" stroke-linejoin="round"/>
+  </defs>
+  <rect width="440" height="148" fill="url(#ground)"/>
+  <use href="#tablet" y="5" fill="#623421"/>
+  <use href="#tablet" fill="url(#clay)" stroke="#e9b573" stroke-width="1.5"/>
+  <use href="#tablet" fill="url(#texture)" opacity=".16"/>
+  <path d="M122 24L119 126" stroke="#78412d" stroke-width="2"/>
+  <path d="M124 24L121 126" stroke="#f2b976"/>
+  <use href="#amount" x="61" y="54"/><use href="#amount" x="90" y="54"/><use href="#amount" x="75" y="84"/>
+  <use href="#ear" y="2" fill="#ffbc78" stroke="#ffbc78" stroke-width="4"/>
+  <use href="#ear" fill="url(#stamp)" stroke="#69361c" stroke-width="3"/>
+  <path d="M94 54L115 35H266M174 88L231 107H266" stroke="#fff2d1" fill="none"/>
+  <g fill="#fff2d1" font-family="Arial, sans-serif" font-size="17">
+    <circle cx="94" cy="54" r="3"/><circle cx="174" cy="88" r="3"/>
+    <text x="278" y="41">Quantity marks</text><text x="278" y="113">Grain sign</text>
+  </g>
+</svg>

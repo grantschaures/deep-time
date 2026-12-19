@@ -32,22 +32,32 @@ The colored overview measures elapsed time since Earth formed, with eon boundari
 | Homo sapiens | [Control of Fire](index.html#fire), [Invention of Writing](index.html#writing) | Earth today |
 | Earth today | [Rise of Artificial Intelligence](index.html#ai) | End of timeline |
 
-## Development
+## Running the Node.js app
 
-Use Node.js 20 or newer with npm. From the project directory, run `npm ci` to restore the locked build tools if needed. Then start the server with
+Use Node.js 20 or newer with npm. The server uses built-in Node modules and the repository includes the compiled browser code. From the project directory, run
 
 ```sh
 npm start
 ```
 
-Open [the timeline](http://127.0.0.1:3000/) in your browser. Refresh after editing to load your changes. Press Ctrl+C in the terminal to stop the server.
+Open [the timeline](http://127.0.0.1:3000/) in your browser. Press Ctrl+C in the terminal to stop the server. Hosting platforms can supply `PORT`. When `PORT` is set or `NODE_ENV=production`, the server listens on all IPv4 interfaces.
 
-- `npm run dev` starts the same development server.
+## Hostinger
+
+Deploy the repository root as a **Node.js Web App** with the **Other** framework preset. Choose `main`, set **Entry file** to `app.js`, select **None** for the build command and leave the output directory blank. If a start command is requested, use `npm start`. Leave the host's assigned port in place.
+
+The Node server in `app.js` serves the site. Browsers load `timeline.js` from `index.html`. After editing TypeScript, run `npm run build` and include the updated `timeline.js` in the same commit as the source changes.
+
+## Development
+
+Run `npm ci` once to install the development tools.
+
+- `npm run dev` starts esbuild on port 3000 for local editing. Stop the Node server first. Refresh the browser to see TypeScript changes.
 - `npm run check` runs strict TypeScript checks.
-- `npm run build` type-checks and regenerates `app.js` for direct opening or static hosting.
-- `npm test` builds the project and verifies chronological order, concept coverage, eon boundaries, date formatting, assets and reference URLs.
+- `npm run build` type-checks and regenerates the browser bundle, `timeline.js`.
+- `npm test` builds the project and verifies the HTTP server, chronological order, concept coverage, eon boundaries, date formatting, assets and reference URLs.
 
-For static hosting, copy `index.html`, `styles.css`, `app.js` and the `assets` directory together.
+For static hosting, copy `index.html`, `styles.css`, `timeline.js` and the `assets` directory together.
 
 ## Editing events
 

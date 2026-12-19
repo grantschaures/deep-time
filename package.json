@@ -3,13 +3,14 @@
   "version": "1.0.0",
   "private": true,
   "description": "An illustrated timeline of Earth’s history.",
+  "main": "app.js",
   "scripts": {
-    "start": "npm run dev",
+    "start": "node app.js",
     "check": "tsc --noEmit",
-    "bundle": "esbuild src/main.ts --bundle --target=es2020 --outfile=app.js",
+    "bundle": "esbuild src/main.ts --bundle --target=es2020 --outfile=timeline.js",
     "build": "npm run check && npm run bundle",
     "dev": "npm run bundle -- --servedir=. --serve=127.0.0.1:3000",
-    "test": "npm run build && esbuild tests/timeline.test.mjs --bundle --platform=node --outfile=node_modules/.cache/timeline.test.cjs && node --test node_modules/.cache/timeline.test.cjs"
+    "test": "npm run build && esbuild tests/timeline.test.mjs --bundle --platform=node --outfile=node_modules/.cache/timeline.test.cjs && node --test node_modules/.cache/timeline.test.cjs tests/server.test.mjs"
   },
   "devDependencies": {
     "esbuild": "0.25.12",
